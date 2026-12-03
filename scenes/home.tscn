@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://caqv4amuwofna"]
+
+[ext_resource type="Texture2D" uid="uid://bbmg4pv8ck0rh" path="res://sprite/home/home.png" id="1_krot7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4wd2"]
+atlas = ExtResource("1_krot7")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w18ys"]
+atlas = ExtResource("1_krot7")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_reixx"]
+atlas = ExtResource("1_krot7")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhids"]
+atlas = ExtResource("1_krot7")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ahern"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4wd2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w18ys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_reixx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhids")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mg723"]
+size = Vector2(30, 22)
+
+[node name="Home" type="Node2D" unique_id=1655396222]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=266567384]
+z_index = 11
+sprite_frames = SubResource("SpriteFrames_ahern")
+autoplay = "default"
+frame_progress = 0.044749226
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1082740621]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1955120904]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_mg723")
